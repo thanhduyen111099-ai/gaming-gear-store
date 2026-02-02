@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Trang chủ</title>
+        <link rel="stylesheet" href="css/all.min.css" />
+        <link rel="stylesheet" href="css/bootstrap.min.css" />
+        <link rel="stylesheet" href="css/jquery-ui.css" />
+        <link rel="stylesheet" href="css/jquery-ui.theme.css" />
+        <link rel="stylesheet" href="css/owl.carousel.css" />
+        <link rel="stylesheet" href="css/owl.theme.default.css" />
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <header class="header">
+            <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+                <div class="container-fluid">
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="offcanvas"
+                        data-bs-target="#headerNavBar"
+                        aria-controls="headerNavBar"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation"
+                    >
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <a class="navbar-brand" href="home.html">
+                        <img id="logo" src="./images/logo-light.png" alt="Game Store" />
+                    </a>
+
+                    <div class="offcanvas offcanvas-start" tabindex="-1" id="headerNavBar">
+                        <div class="offcanvas-header">
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        </div>
+
+                        <div class="offcanvas-body">
+                            <ul class="navbar-nav">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="home.html">Trang chủ</a>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Cửa hàng</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="shop.html">Cửa hàng</a></li>
+                                        <li><a class="dropdown-item" href="shopping-cart.html">Giỏ hàng</a></li>
+                                        <li><a class="dropdown-item" href="payment.html">Thanh toán</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">danh mục</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="shop.html">Tất cả sản phẩm</a></li>
+                                        <li><a class="dropdown-item" href="shop.html">Sản phẩm theo chủ đề</a></li>
+                                        <li><a class="dropdown-item" href="shop.html">Sản phẩm Nổi bật</a></li>
+                                        <li><a class="dropdown-item" href="shop.html">Sản phẩm Thịnh hành</a></li>
+                                        <li><a class="dropdown-item" href="shop.html">Các tựa Game thịnh hành</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Tin tức</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Liên hệ</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <ul class="navbar-icons-list">
+                        <li class="navbar-icon">
+                            <button id="btn-search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                        </li>
+                        <li class="navbar-icon">
+                            <button><i class="fa-solid fa-user"></i></button>
+                        </li>
+                        <li class="navbar-icon">
+                            <button class="btn-basket-shopping">
+                                <a href="shopping-cart.html"><i class="fa-solid fa-basket-shopping"></i></a>
+                                <span> 4 </span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+                <form action="" id="search-form">
+                    <input type="text" name="search" placeholder="Tìm kiếm sản phẩm..." />
+                    <button class="btn-1" id="sf-btn-submit" type="submit">Tìm kiếm</button>
+                    <button class="sf-btn-close"><i class="fa-solid fa-x"></i></button>
+                </form>
+            </nav>
+        </header>
+
+        <div id="main-banner" class="carousel slide carousel-fade">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#main-banner" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#main-banner" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#main-banner" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="carousel-img">
+                        <img src="./images/slider-1.png" alt="..." />
+                        <div class="foreground"></div>
+                    </div>
+
+                    <div class="carousel-caption">
+                        <h4>Trở Thành Huyền Thoại Chiến Binh</h4>
+                        <p>Game bản quyền, phụ kiện chiến game chất lượng cao - Tất cả trong một.</p>
+                        <button class="btn-1">Xem chi tiết</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-img">
+                        <img src="./images/slider-2.jpg" alt="..." />
+                        <div class="foreground"></div>
+                    </div>
+                    <div class="carousel-caption">
+                        <h4>Đột Nhập Thế Giới Game Huyền Bí</h4>
+                        <p>Game nhập vai, chiến thuật, hành động - Nơi bạn là kẻ viết lại số phận.</p>
+                        <button class="btn-1">Xem chi tiết</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-img">
+                        <img src="./images/slider-3.jpg" alt="..." />
+                        <div class="foreground"></div>
+                    </div>
+                    <div class="carousel-caption">
+                        <h4>Chiến Trường Chờ Đón</h4>
+                        <p>BST thiết bị chơi game đỉnh cao và các tựa game hot nhất hiện nay - Bắt đầu hành trình của bạn từ đây.</p>
+                        <button class="btn-1">Xem chi tiết</button>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#main-banner" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#main-banner" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+
+        <section class="categories">
+            <div class="section-title">
+                <div class="title">
+                    <span class="line-1"></span>
+                    <h5>danh mục sản phẩm</h5>
+                    <span class="line-2"></span>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="owl-carousel owl-theme" id="categories">
+                    <div class="cat-item">
+                        <a href="#">
+                            <div class="cat-img">
+                                <img src="./images/pr-1.png" alt="Playstation" />
+                            </div>
+
+                            <div class="cat-name">
+                                <p>PlayStation</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="cat-item">
+                        <a href="#">
+                            <div class="cat-img">
+                                <img src="./images/pr-14.webp" alt="ROG Ally" />
+                            </div>
+
+                            <div class="cat-name">
+                                <p>ROG Ally</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="cat-item">
+                        <a href="#">
+                            <div class="cat-img">
+                                <img src="./images/pr-9.png" alt="Tay cầm chơi Game" />
+                            </div>
+
+                            <div class="cat-name">
+                                <p>Tay cầm chơi Game</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="cat-item">
+                        <a href="#">
+                            <div class="cat-img">
+                                <img src="./images/pr-5.png" alt="Bàn phím Gaming" />
+                            </div>
+
+                            <div class="cat-name">
+                                <p>Bàn phím Gaming</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="cat-item">
+                        <a href="#">
+                            <div class="cat-img">
+                                <img src="./images/pr-13.webp" alt="Chuột Gaming" />
+                            </div>
+
+                            <div class="cat-name">
+                                <p>Chuột Gaming</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="cat-item">
+                        <a href="#">
+                            <div class="cat-img">
+                                <img src="./images/pr-white-1.webp" alt="Tai nghe Gaming" />
+                            </div>
+
+                            <div class="cat-name">
+                                <p>Tai nghe Gaming</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="cat-item">
+                        <a href="#">
+                            <div class="cat-img">
+                                <img src="./images/pr-8.png" alt="Ghế Gaming" />
+                            </div>
+
+                            <div class="cat-name">
+                                <p>Ghế Gaming</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="flash-sale">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 col-12 mb-md-0 mb-3">
+                        <div class="banner">
+                            <div class="banner-img">
+                                <img src="./images/banner-1.jpg" alt="" class="banner-image flash-sale-img" />
+                            </div>
+                            <div class="banner-content flash-sale-content">
+                                <button class="btn-nav">
+                                    <span><i class="fa-solid fa-arrow-right"></i></span>
+                                </button>
+                                <span class="tag-sale">GIẢM 30%</span>
+                                <h5>Apocalyptic For Battles Fight</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-12">
+                        <div class="banner">
+                            <div class="banner-img">
+                                <img src="./images/banner-2.jpg" alt="" class="banner-image flash-sale-img" />
+                            </div>
+                            <div class="banner-content flash-sale-content">
+                                <button class="btn-nav">
+                                    <span><i class="fa-solid fa-arrow-right"></i></span>
+                                </button>
+                                <span class="tag-sale">GIẢM 30%</span>
+                                <h5>Apocalyptic For Battles Fight</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trending-gaming-gear">
+            <div class="section-title">
+                <h4>sản phẩm thịnh hành</h4>
+            </div>
+            <div class="container">
+                <ul class="nav" id="gaming-gear-filter">
+                    <li class="nav-item"><button class="btn-2 active" data-bs-target="#trending" data-bs-toggle="tab">Nổi bật</button></li>
+                    <li class="nav-item"><button class="btn-2" data-bs-target="#new" data-bs-toggle="tab">Mới về</button></li>
+                </ul>
+                <div class="tab-content mt-4">
+                    <div class="tab-pane active" id="trending">
+                        <div class="row">
+                            <div class="col-lg-3 col-sm-6 col-12 tab-item">
+                                <div class="product-item">
+                                    <span class="tag-sale">giảm 30%</span>
+                                    <div class="pr-icons">
+                                        <button class="btn-3"><i class="fa-solid fa-heart"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-cart-shopping"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-eye"></i></button>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img class="w-100" src="./images/pr-1.png" alt="" />
+                                    </div>
+                                    <h5 class="pr-name">DIGITAL CONTROLLERS GAMING SET</h5>
+                                    <div class="pr-prices">
+                                        <span class="old-price">5.200.000</span>
+                                        <span class="new-price">3.640.000 vnđ</span>
+                                    </div>
+                                    <button onclick="redirectToProduct()" class="btn-nav-2">Mua ngay</button>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6 col-12 tab-item">
+                                <div class="product-item">
+                                    <div class="pr-icons">
+                                        <button class="btn-3"><i class="fa-solid fa-heart"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-cart-shopping"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-eye"></i></button>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img class="w-100" src="./images/pr-2.png" alt="" />
+                                    </div>
+                                    <h5 class="pr-name">RED BUTO REALITY GLASSES JOYSTICK</h5>
+                                    <div class="pr-prices">
+                                        <span class="new-price">2.375.000 vnđ</span>
+                                    </div>
+                                    <button onclick="redirectToProduct()" class="btn-nav-2">Mua ngay</button>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6 col-12 tab-item">
+                                <div class="product-item">
+                                    <span class="tag-sale">giảm 10%</span>
+                                    <div class="pr-icons">
+                                        <button class="btn-3"><i class="fa-solid fa-heart"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-cart-shopping"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-eye"></i></button>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img class="w-100" src="./images/pr-3.png" alt="" />
+                                    </div>
+                                    <h5 class="pr-name">BLUE HEADPHONE GLASSES & CONTROLLERS</h5>
+                                    <div class="pr-prices">
+                                        <span class="old-price">3.600.000</span>
+                                        <span class="new-price">3.240.000 vnđ</span>
+                                    </div>
+                                    <button onclick="redirectToProduct()" class="btn-nav-2">Mua ngay</button>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6 col-12 tab-item">
+                                <div class="product-item">
+                                    <div class="pr-icons">
+                                        <button class="btn-3"><i class="fa-solid fa-heart"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-cart-shopping"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-eye"></i></button>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img class="w-100" src="./images/pr-4.png" alt="" />
+                                    </div>
+                                    <h5 class="pr-name">DIGITAL GLASSES & CONTROLLERS TABLE</h5>
+                                    <div class="pr-prices">
+                                        <span class="new-price">2.800.000 vnđ</span>
+                                    </div>
+                                    <button onclick="redirectToProduct()" class="btn-nav-2">Mua ngay</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="new">
+                        <div class="row">
+                            <div class="col-lg-3 col-sm-6 col-12 tab-item">
+                                <div class="product-item">
+                                    <span class="tag-sale">Mới</span>
+                                    <div class="pr-icons">
+                                        <button class="btn-3"><i class="fa-solid fa-heart"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-cart-shopping"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-eye"></i></button>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img class="w-100" src="./images/pr-5.png" alt="" />
+                                    </div>
+                                    <h5 class="pr-name">DIGITAL CONTROLLERS GAMING SET</h5>
+                                    <div class="pr-prices">
+                                        <span class="new-price">3.640.000 vnđ</span>
+                                    </div>
+                                    <button onclick="redirectToProduct()" class="btn-nav-2">Mua ngay</button>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6 col-12 tab-item">
+                                <div class="product-item">
+                                    <span class="tag-sale">Mới</span>
+                                    <div class="pr-icons">
+                                        <button class="btn-3"><i class="fa-solid fa-heart"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-cart-shopping"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-eye"></i></button>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img class="w-75" src="./images/pr-6.png" alt="" />
+                                    </div>
+                                    <h5 class="pr-name">GAMING CONSOLE REALITY GLASSES & CONTROLLERS</h5>
+                                    <div class="pr-prices">
+                                        <span class="new-price">2.375.000 vnđ</span>
+                                    </div>
+                                    <button onclick="redirectToProduct()" class="btn-nav-2">Mua ngay</button>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6 col-12 tab-item">
+                                <div class="product-item">
+                                    <span class="tag-sale">Mới</span>
+                                    <div class="pr-icons">
+                                        <button class="btn-3"><i class="fa-solid fa-heart"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-cart-shopping"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-eye"></i></button>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img class="w-75" src="./images/pr-7.png" alt="" />
+                                    </div>
+                                    <h5 class="pr-name">HEADPHONE REALITY GLASSES FIRE</h5>
+                                    <div class="pr-prices">
+                                        <span class="new-price">3.240.000 vnđ</span>
+                                    </div>
+                                    <button onclick="redirectToProduct()" class="btn-nav-2">Mua ngay</button>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6 col-12 tab-item">
+                                <div class="product-item">
+                                    <span class="tag-sale">Mới</span>
+                                    <div class="pr-icons">
+                                        <button class="btn-3"><i class="fa-solid fa-heart"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-cart-shopping"></i></button>
+                                        <button class="btn-3"><i class="fa-solid fa-eye"></i></button>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img class="w-100" src="./images/pr-8.png" alt="" />
+                                    </div>
+                                    <h5 class="pr-name">VIRTUAL REALITY GLASSES & CONTROLLERS</h5>
+                                    <div class="pr-prices">
+                                        <span class="new-price">7.800.000 vnđ</span>
+                                    </div>
+                                    <button onclick="redirectToProduct()" class="btn-nav-2">Mua ngay</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="banner-2">
+            <div class="banner-caption">
+                <span class="tag-sale">game yêu thích</span>
+                <h4>SWEET REVENGE GAMEPLAY</h4>
+                <p>Lorem ipsum nullam risus nunc lobortis ultrices tellus fringilla feugiat habitant in metus fermentum et proin ut massa imperdiet amet.</p>
+                <button class="btn-nav-2">Xem chi tiết</button>
+            </div>
+            <button class="btn-play"><i class="fa-solid fa-play"></i></button>
+        </section>
+
+        <section class="trending-games">
+            <div class="section-title">
+                <div class="title">
+                    <span class="line-1"></span>
+                    <h5>danh mục trò chơi</h5>
+                    <span class="line-2"></span>
+                </div>
+                <h4>GAMEs THỊNH HÀNH</h4>
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-6 col-md-4 col-lg-3 mb-4">
+                        <div class="banner">
+                            <div class="banner-img">
+                                <img src="./images/game-1.png" alt="" class="banner-image gaming" />
+                            </div>
+                            <div class="banner-content gaming-content">
+                                <button class="btn-nav">
+                                    <span><i class="fa-solid fa-arrow-right"></i></span>
+                                </button>
+                                <span class="tag-sale">thịnh hành</span>
+                                <h5>Sweet revenge gameplay</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 mb-4">
+                        <div class="banner">
+                            <div class="banner-img">
+                                <img src="./images/game-2.png" alt="" class="banner-image gaming" />
+                            </div>
+                            <div class="banner-content gaming-content">
+                                <button class="btn-nav">
+                                    <span><i class="fa-solid fa-arrow-right"></i></span>
+                                </button>
+                                <span class="tag-sale">thịnh hành</span>
+                                <h5>Sweet revenge gameplay</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 mb-4">
+                        <div class="banner">
+                            <div class="banner-img">
+                                <img src="./images/game-3.png" alt="" class="banner-image gaming" />
+                            </div>
+                            <div class="banner-content gaming-content">
+                                <button class="btn-nav">
+                                    <span><i class="fa-solid fa-arrow-right"></i></span>
+                                </button>
+                                <span class="tag-sale">thịnh hành</span>
+                                <h5>Sweet revenge gameplay</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 mb-4">
+                        <div class="banner">
+                            <div class="banner-img">
+                                <img src="./images/game-4.png" alt="" class="banner-image gaming" />
+                            </div>
+                            <div class="banner-content gaming-content">
+                                <button class="btn-nav">
+                                    <span><i class="fa-solid fa-arrow-right"></i></span>
+                                </button>
+                                <span class="tag-sale">thịnh hành</span>
+                                <h5>Sweet revenge gameplay</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 mb-4">
+                        <div class="banner">
+                            <div class="banner-img">
+                                <img src="./images/game-5.png" alt="" class="banner-image gaming" />
+                            </div>
+                            <div class="banner-content gaming-content">
+                                <button class="btn-nav">
+                                    <span><i class="fa-solid fa-arrow-right"></i></span>
+                                </button>
+                                <span class="tag-sale">thịnh hành</span>
+                                <h5>Sweet revenge gameplay</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 mb-4">
+                        <div class="banner">
+                            <div class="banner-img">
+                                <img src="./images/game-6.png" alt="" class="banner-image gaming" />
+                            </div>
+                            <div class="banner-content gaming-content">
+                                <button class="btn-nav">
+                                    <span><i class="fa-solid fa-arrow-right"></i></span>
+                                </button>
+                                <span class="tag-sale">thịnh hành</span>
+                                <h5>Sweet revenge gameplay</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 mb-4">
+                        <div class="banner">
+                            <div class="banner-img">
+                                <img src="./images/game-7.png" alt="" class="banner-image gaming" />
+                            </div>
+                            <div class="banner-content gaming-content">
+                                <button class="btn-nav">
+                                    <span><i class="fa-solid fa-arrow-right"></i></span>
+                                </button>
+                                <span class="tag-sale">thịnh hành</span>
+                                <h5>Sweet revenge gameplay</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 mb-4">
+                        <div class="banner">
+                            <div class="banner-img">
+                                <img src="./images/game-8.png" alt="" class="banner-image gaming" />
+                            </div>
+                            <div class="banner-content gaming-content">
+                                <button class="btn-nav">
+                                    <span><i class="fa-solid fa-arrow-right"></i></span>
+                                </button>
+                                <span class="tag-sale">thịnh hành</span>
+                                <h5>Sweet revenge gameplay</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="feedbacks">
+            <div class="container">
+                <div class="owl-carousel owl-theme" id="feedbacks">
+                    <div class="feedback">
+                        <div class="row">
+                            <div class="col-lg-3">
+                                <img src="./images/user-1.jpg" alt="" class="image-user" />
+                            </div>
+                            <div class="col-lg-9 col-12 feedback-content">
+                                <p>
+                                    These are great quality eye glasses and I love how you can choose the lens power for each eye. I searched the internet for a while and this is
+                                    the only company I found that did that.
+                                </p>
+
+                                <div class="user-infor">
+                                    <img src="./images/user-1.jpg" alt="" class="image-user" />
+                                    <div class="infor">
+                                        <p class="user-name">Leah jonas</p>
+                                        <p class="user-job">Developer</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feedback">
+                        <div class="row">
+                            <div class="col-lg-3">
+                                <img src="./images/user-2.jpg" alt="" class="image-user" />
+                            </div>
+                            <div class="col-lg-9 col-12 feedback-content">
+                                <p>
+                                    This digital agency completely transformed our online presence. Their expertise, creativity, and attention to detail exceeded all our
+                                    expectations. We highly rtheir…
+                                </p>
+
+                                <div class="user-infor">
+                                    <img src="./images/user-1.jpg" alt="" class="image-user" />
+                                    <div class="infor">
+                                        <p class="user-name">Webcly Jhonson</p>
+                                        <p class="user-job">Senior engineer</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feedback">
+                        <div class="row">
+                            <div class="col-lg-3">
+                                <img src="./images/user-3.jpg" alt="" class="image-user" />
+                            </div>
+                            <div class="col-lg-9 col-12 feedback-content">
+                                <p>
+                                    I was surprised by how sharp and clear the visuals were. The build quality is excellent, and the customization options for my eyes made a huge
+                                    difference. It's hard to find a brand that cares this much about user experience.
+                                </p>
+
+                                <div class="user-infor">
+                                    <img src="./images/user-1.jpg" alt="" class="image-user" />
+                                    <div class="infor">
+                                        <p class="user-name">Alex Hunter</p>
+                                        <p class="user-job">Tech reviewer</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="blogs">
+            <div class="section-title">
+                <div class="title">
+                    <span class="line-1"></span>
+                    <h5>TIN TỨC</h5>
+                    <span class="line-2"></span>
+                </div>
+                <h4>THÔNG TIN & BLOGS MỚI NHẤT</h4>
+            </div>
+            <div class="container-fluid">
+                <div class="owl-carousel owl-theme" id="blog">
+                    <div class="blog">
+                        <img src="./images/blog-1.jpg" alt="" class="blog-image" />
+                        <div class="frame frame-top"></div>
+                        <div class="frame frame-bottom"></div>
+                        <h6 class="blog-title">CPanel là gì? Hướng dẫn chi tiết từ A đến Z</h6>
+                        <div class="blog-disc">
+                            <p class="blog-date">22/07</p>
+                            <p class="disc">Khám phá toàn bộ tiềm năng của dịch vụ hosting với hướng dẫn cPanel chi tiết, phù hợp cho cả người mới và chuyên gia.</p>
+                        </div>
+                        <button class="btn-nav-2">Xem chi tiết</button>
+                    </div>
+                    <div class="blog">
+                        <img src="./images/blog-2.jpg" alt="" class="blog-image" />
+                        <div class="frame frame-top"></div>
+                        <div class="frame frame-bottom"></div>
+                        <h6 class="blog-title">Hướng Dẫn Toàn Tập Làm Chủ Bảng Điều Khiển</h6>
+                        <div class="blog-disc">
+                            <p class="blog-date">22/07</p>
+                            <p class="disc">Tối ưu kỹ năng chơi game: Hướng dẫn kết hợp chiến thuật, thể chất và tinh thần để giành chiến thắng cho mọi tựa game.</p>
+                        </div>
+                        <button class="btn-nav-2">Xem chi tiết</button>
+                    </div>
+                    <div class="blog">
+                        <img src="./images/blog-3.jpg" alt="" class="blog-image" />
+                        <div class="frame frame-top"></div>
+                        <div class="frame frame-bottom"></div>
+                        <h6 class="blog-title">Palworld: Tựa game bùng nổ chỉ sau 1 tháng ra mắt</h6>
+                        <div class="blog-disc">
+                            <p class="blog-date">22/07</p>
+                            <p class="disc">Chỉ trong 1 tháng, Palworld nhanh chóng trở thành tựa game hiện tượng, thu hút sự chú ý của cộng đồng game thủ toàn cầu.</p>
+                        </div>
+                        <button class="btn-nav-2">Xem chi tiết</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="brands">
+            <div class="container-fluid">
+                <div class="owl-carousel owl-theme" id="brands">
+                    <div class="brand">
+                        <img src="./images/brand-1.png" alt="" class="brand-image" />
+                    </div>
+                    <div class="brand">
+                        <img src="./images/brand-2.png" alt="" class="brand-image" />
+                    </div>
+                    <div class="brand">
+                        <img src="./images/brand-3.png" alt="" class="brand-image" />
+                    </div>
+                    <div class="brand">
+                        <img src="./images/brand-4.png" alt="" class="brand-image" />
+                    </div>
+                    <div class="brand">
+                        <img src="./images/brand-5.png" alt="" class="brand-image" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-top">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-3 col-sm-4 col-12">
+                            <div class="footer-column">
+                                <h6 class="footer-title">DỊCH VỤ</h6>
+
+                                <ul class="footer-list">
+                                    <li><a href="#">Giao hàng toàn quốc</a></li>
+                                    <li><a href="#">Thanh toán miễn phí</a></li>
+                                    <li><a href="#">Phiếu quà tặng</a></li>
+                                    <li><a href="#">Thanh toán Online</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-sm-4 col-12">
+                            <div class="footer-column">
+                                <h6 class="footer-title">TÀI KHOẢN</h6>
+
+                                <ul class="footer-list">
+                                    <li><a href="#">Đăng ký</a></li>
+                                    <li><a href="#">Đăng nhập</a></li>
+                                    <li><a href="#">Hồ sơ cá nhân</a></li>
+                                    <li><a href="#">Quên mật khẩu</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-sm-4 col-12">
+                            <div class="footer-column">
+                                <h6 class="footer-title">GIỎ HÀNG</h6>
+
+                                <ul class="footer-list">
+                                    <li><a href="#">Giỏ hàng</a></li>
+                                    <li><a href="#">Tra cứu đơn hàng</a></li>
+                                    <li><a href="#">Sản phẩm yêu thích</a></li>
+                                    <li><a href="#">Lịch sử mua hàng</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-12">
+                            <div class="footer-column">
+                                <h6 class="footer-title">LIÊN HỆ</h6>
+
+                                <ul class="footer-list footer-contact">
+                                    <li>
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        <span>227 Nguyễn Văn Cừ, Phường Chợ Quán, Thành phố Hồ Chí Minh</span>
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+84 909 456 789</span>
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>info@gamestore.com.vn</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6 col-12">
+                            <form class="footer-subscribe-form">
+                                <input type="email" class="subscribe-input" placeholder="Email" />
+                                <button type="submit" class="subscribe-button">Đăng ký</button>
+                            </form>
+                        </div>
+                        <div class="col-md-6 col-12">
+                            <ul class="social-icons">
+                                <li>
+                                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="fa-brands fa-google-plus-g"></i></a>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- script -->
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/jquery-3.7.1.min.js"></script>
+        <script src="js/jquery-ui.js"></script>
+        <script src="js/owl.carousel.js"></script>
+        <script src="js/script.js"></script>
+        <!-- <script src="js/main.js"></script> -->
+    </body>
+</html>

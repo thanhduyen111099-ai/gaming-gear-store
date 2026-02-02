@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Thanh toán</title>
+        <link rel="stylesheet" href="css/all.min.css" />
+        <link rel="stylesheet" href="css/bootstrap.min.css" />
+        <link rel="stylesheet" href="css/jquery-ui.css" />
+        <link rel="stylesheet" href="css/jquery-ui.theme.css" />
+        <link rel="stylesheet" href="css/owl.carousel.css" />
+        <link rel="stylesheet" href="css/owl.theme.default.css" />
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <header class="header">
+            <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+                <div class="container-fluid">
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="offcanvas"
+                        data-bs-target="#headerNavBar"
+                        aria-controls="headerNavBar"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation"
+                    >
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <a class="navbar-brand" href="home.html">
+                        <img id="logo" src="./images/logo-light.png" alt="Game Store" />
+                    </a>
+
+                    <div class="offcanvas offcanvas-start" tabindex="-1" id="headerNavBar">
+                        <div class="offcanvas-header">
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        </div>
+
+                        <div class="offcanvas-body">
+                            <ul class="navbar-nav">
+                                <li class="nav-item">
+                                    <a class="nav-link" aria-current="page" href="home.html">Trang chủ</a>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link active dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Cửa hàng</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="shop.html">Cửa hàng</a></li>
+                                        <li><a class="dropdown-item" href="shopping-cart.html">Giỏ hàng</a></li>
+                                        <li><a class="dropdown-item" href="payment.html">Thanh toán</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">danh mục</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="shop.html">Tất cả sản phẩm</a></li>
+                                        <li><a class="dropdown-item" href="shop.html">Sản phẩm theo chủ đề</a></li>
+                                        <li><a class="dropdown-item" href="shop.html">Sản phẩm Nổi bật</a></li>
+                                        <li><a class="dropdown-item" href="shop.html">Sản phẩm Thịnh hành</a></li>
+                                        <li><a class="dropdown-item" href="shop.html">Các tựa Game thịnh hành</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Tin tức</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Liên hệ</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <ul class="navbar-icons-list">
+                        <li class="navbar-icon">
+                            <button id="btn-search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                        </li>
+                        <li class="navbar-icon">
+                            <button><i class="fa-solid fa-user"></i></button>
+                        </li>
+                        <li class="navbar-icon">
+                            <button class="btn-basket-shopping">
+                                <a href="shopping-cart.html"><i class="fa-solid fa-basket-shopping"></i></a>
+                                <span> 4 </span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+                <form action="" id="search-form">
+                    <input type="text" name="search" placeholder="Tìm kiếm sản phẩm..." />
+                    <button class="btn-1" id="sf-btn-submit" type="submit">Tìm kiếm</button>
+                    <button class="sf-btn-close"><i class="fa-solid fa-x"></i></button>
+                </form>
+            </nav>
+        </header>
+
+        <section class="breadcrumbs">
+            <div class="section-title">
+                <div class="title">
+                    <span class="line-1"></span>
+                    <ol>
+                        <li class="breadcrumb-item"><a href="home.html">Trang chủ</a></li>
+                        <li class="breadcrumb-item"><a href="shop.html">Cửa hàng</a></li>
+                        <li class="breadcrumb-item"><a href="shopping-cart.html">Giỏ hàng</a></li>
+                        <li class="breadcrumb-item active" aria-current="page"><a href="payment.html">Thanh toán</a></li>
+                    </ol>
+                    <span class="line-2"></span>
+                </div>
+                <h4>Thanh toán</h4>
+            </div>
+        </section>
+
+        <div class="checkout">
+            <div class="container">
+                <div class="signup">
+                    <p><a href="#">Đăng nhập</a> hoặc <a href="#">Tạo tài khoản</a> để thanh toán nhanh hơn</p>
+                </div>
+
+                <p class="required">Các trường có dấu (<span>*</span>) là bắt buộc</p>
+
+                <div class="row">
+                    <div class="col-lg-5 col-12 checkout-form">
+                        <section class="checkout-section">
+                            <h4 class="checkout-section-title">Địa chỉ giao hàng</h4>
+                            <form class="checkout-form-group">
+                                <div class="form-group">
+                                    <label for="fullname" class="form-label">Họ và tên <span class="required">*</span></label>
+                                    <input type="text" id="fullname" name="fullname" class="form-select form-input" placeholder="Nhập Họ và tên" required />
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone" class="form-label">Số điện thoại <span class="required">*</span></label>
+                                    <input type="tel" id="phone" name="phone" class="form-select form-input" placeholder="Nhập số điện thoại liên hệ" required />
+                                </div>
+                                <div class="form-group">
+                                    <label for="country" class="form-label">Quốc gia/Khu vực <span class="required">*</span></label>
+                                    <select id="country" name="country" class="form-select">
+                                        <option selected>Việt Nam</option>
+                                        <option>Mỹ</option>
+                                        <option>Nhật Bản</option>
+                                        <option>Hàn Quốc</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="city" class="form-label">Tỉnh/Thành phố<span class="required">*</span></label>
+                                    <select id="city" name="city" class="form-select">
+                                        <option selected>Hồ Chí Minh</option>
+                                        <option>Hà Nội</option>
+                                        <option>Đà Nẵng</option>
+                                        <option>Cần Thơ</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ward" class="form-label">Phường/Xã<span class="required">*</span></label>
+                                    <select id="ward" name="ward" class="form-select">
+                                        <option selected>Phường Chợ Quán</option>
+                                        <option>Phường Sài Gòn</option>
+                                        <option>Phường Gia Định</option>
+                                        <option>Phường Chợ Lớn</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="address" class="form-label">Địa chỉ <span class="required">*</span></label>
+                                    <input type="text" id="address" name="address" class="form-select form-input" placeholder="Nhập tên đường, tòa nhà, số nhà" required />
+                                </div>
+                                <div class="form-group">
+                                    <label for="address-type" class="form-label">Địa chỉ </label>
+                                    <div class="address-type">
+                                        <input type="radio" name="address-type" id="home" />
+                                        <label for="home">Nhà riêng</label>
+
+                                        <input type="radio" name="address-type" id="office" />
+                                        <label for="office">Văn phòng</label>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email </label>
+                                    <input type="email" id="email" name="email" class="form-select form-input" placeholder="Nhập email liên hệ" />
+                                </div>
+                            </form>
+                        </section>
+
+                        <section class="shipping-method">
+                            <h4 class="checkout-section-title">PHƯƠNG THỨC GIAO HÀNG</h4>
+
+                            <div class="method__option">
+                                <input type="radio" name="shipping" id="shipping-standard" class="method__input" checked />
+
+                                <label for="shipping-standard" class="method__label">
+                                    <div class="method__header">
+                                        <span class="method__name">Giao hàng tiêu chuẩn</span>
+                                        <span class="shipping-method__price">35.000 VNĐ</span>
+                                    </div>
+
+                                    <p class="shipping-method__note">Giao hàng tiêu chuẩn tại Việt Nam. Giá vận chuyển đã bao gồm Thuế & Phí.</p>
+
+                                    <p class="shipping-method__note">Ngày giao dự kiến <strong>2 - 3 ngày</strong> làm việc tuỳ thuộc vào khu vực của khách hàng.</p>
+                                </label>
+                            </div>
+
+                            <div class="method__option">
+                                <input type="radio" name="shipping" id="shipping-express" class="method__input" />
+                                <label for="shipping-express" class="method__label">
+                                    <div class="method__header">
+                                        <span class="method__name">Giao hàng nhanh</span>
+                                        <span class="shipping-method__price">50.000 VNĐ</span>
+                                    </div>
+                                    <p class="shipping-method__note">Giao hàng tiêu chuẩn tại Việt Nam. Giá vận chuyển đã bao gồm Thuế & Phí.</p>
+                                    <p class="shipping-method__note">Ngày giao dự kiến <strong>1 - 3 ngày</strong> làm việc tuỳ thuộc vào khu vực của khách hàng.</p>
+                                </label>
+                            </div>
+                        </section>
+
+                        <section class="payment-method">
+                            <h4 class="checkout-section-title">PHƯƠNG THỨC THANH TOÁN</h4>
+
+                            <div class="method__option">
+                                <input type="radio" name="payment" id="credit-card" class="method__input" checked />
+
+                                <label for="credit-card" class="method__label">
+                                    <div class="method__header">
+                                        <span class="method__name">Credit/Debit Card</span>
+                                        <ul class="payment-method__icon-list">
+                                            <li class="payment-method__icon"><img src="./images/credit-card-1.png" alt="" /></li>
+                                            <li class="payment-method__icon"><img src="./images/credit-card-2.png" alt="" /></li>
+                                            <li class="payment-method__icon"><img src="./images/credit-card-3.png" alt="" /></li>
+                                            <li class="payment-method__icon"><img src="./images/credit-card-4.png" alt="" /></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="payment-method__info pb-4">
+                                        <div class="form-group">
+                                            <label for="name-on-card" class="form-label">Chủ thẻ <span> *</span></label>
+                                            <input type="text" id="name-on-card" class="form-select form-input" name="name-on-card" placeholder="Nhập Họ và Tên chủ thẻ" />
+                                        </div>
+
+                                        <div class="form-group">
+                                            <label for="credit-card__number" class="form-label">Số thẻ <span> *</span></label>
+                                            <input type="number" id="credit-card__number" class="form-select form-input" name="credit-card__number" placeholder="Nhập số thẻ" />
+                                            <i class="fa-solid fa-camera"></i>
+                                        </div>
+
+                                        <div class="row">
+                                            <div class="form-group col-7">
+                                                <label for="expiration" class="form-label">Ngày hết hạn <span> *</span></label>
+                                                <input type="month" id="expiration" class="form-select form-input" name="expiration" />
+                                            </div>
+                                            <div class="form-group col-5">
+                                                <label for="CCV" class="form-label">Mã CVV <span> *</span></label>
+                                                <input type="number" id="CCV" class="form-select form-input" name="CCV" placeholder="CVV" />
+                                                <i class="fa-regular fa-circle-question"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="method__option">
+                                <input type="radio" name="payment" id="cod" class="method__input" />
+
+                                <label for="cod" class="method__label">
+                                    <div class="method__header">
+                                        <span class="method__name">Thanh toán khi nhận hàng</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="col-lg-7 col-12 order-summary">
+                        <section class="cart-shopping">
+                            <div class="section-title">
+                                <h4>Đơn hàng của bạn</h4>
+                            </div>
+
+                            <ul class="order-summary__list">
+                                <li class="order-summary__item">
+                                    <div class="order-summary__image">
+                                        <img src="./images/pr-white-1.webp" alt="G335 white" class="h-100" />
+                                    </div>
+
+                                    <div class="order-summary__details">
+                                        <div class="order-summary__detail">
+                                            <h5 class="order-summary__name">G335</h5>
+                                            <span>-</span>
+                                            <p class="order-summary__variant">white</p>
+                                        </div>
+
+                                        <div class="order-summary__detail">
+                                            <p class="order-summary__qty">SL.1</p>
+                                            <p class="order-summary__price">4.490.000 VNĐ</p>
+                                        </div>
+                                    </div>
+                                </li>
+
+                                <li class="order-summary__item">
+                                    <div class="order-summary__image">
+                                        <img src="./images/pr-black-1.webp" alt="G335 black" class="h-100" />
+                                    </div>
+
+                                    <div class="order-summary__details">
+                                        <div class="order-summary__detail">
+                                            <h5 class="order-summary__name">G335</h5>
+                                            <span>-</span>
+                                            <p class="order-summary__variant">black</p>
+                                        </div>
+
+                                        <div class="order-summary__detail">
+                                            <p class="order-summary__qty">SL.1</p>
+                                            <p class="order-summary__price">4.490.000 VNĐ</p>
+                                        </div>
+                                    </div>
+                                </li>
+
+                                <li class="order-summary__item">
+                                    <div class="order-summary__image">
+                                        <img src="./images/pr-1.png" alt="Digital Controller" class="h-100" />
+                                    </div>
+
+                                    <div class="order-summary__details">
+                                        <div class="order-summary__detail">
+                                            <h5 class="order-summary__name">Digital Controller ...</h5>
+                                            <span>-</span>
+                                            <p class="order-summary__variant">full set</p>
+                                        </div>
+
+                                        <div class="order-summary__detail">
+                                            <p class="order-summary__qty">SL.1</p>
+                                            <p class="order-summary__price">3.640.000 VNĐ</p>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </section>
+
+                        <div class="form-group row">
+                            <div class="col-9">
+                                <label for="coupon" class="form-label">Mã khuyến mãi</label>
+
+                                <input type="text" id="coupon" name="coupon" class="form-select form-input" placeholder="FreeShip12" />
+                            </div>
+
+                            <div class="col-3">
+                                <button type="button" class="btn-2" id="liveToastBtn">Kiểm tra</button>
+
+                                <div class="toast-container">
+                                    <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+                                        <div class="toast-header">
+                                            <img src="./images/logo-light.png" alt="Game Store" />
+                                            <small>1 phút trước</small>
+                                            <button type="button" data-bs-dismiss="toast" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+                                        </div>
+                                        <div class="toast-body">Áp dụng mã khuyến mãi thành công! <br />Bạn được giảm <strong> 50.000 VNĐ</strong></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <section class="payment-summary">
+                            <div class="section-title">
+                                <h4>CHI TIẾT THANH TOÁN</h4>
+                            </div>
+
+                            <ul class="payment-summary__list">
+                                <li class="payment-summary__row">
+                                    <span class="payment-summary__label">Tổng tiền hàng</span>
+                                    <span class="payment-summary__value">12.620.000</span>
+                                </li>
+                                <li class="payment-summary__row">
+                                    <span class="payment-summary__label">Tổng tiền phí vận chuyển</span>
+                                    <span class="payment-summary__value">50.000</span>
+                                </li>
+                                <li class="payment-summary__row">
+                                    <span class="payment-summary__label">Giảm giá phí vận chuyển</span>
+                                    <span class="payment-summary__value">-50.000</span>
+                                </li>
+                            </ul>
+
+                            <div class="payment-summary__total">
+                                <span class="payment-summary__total-label">Tổng thanh toán</span>
+                                <span class="payment-summary__total-value">12.620.000</span>
+                            </div>
+                        </section>
+
+                        <div class="order-buttons">
+                            <button class="btn-2"><a href="./shopping-cart.html">Chỉnh sửa đơn hàng</a></button>
+                            <button class="btn-1">Đặt hàng</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="site-footer">
+            <div class="footer-top">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-3 col-sm-4 col-12">
+                            <div class="footer-column">
+                                <h6 class="footer-title">DỊCH VỤ</h6>
+
+                                <ul class="footer-list">
+                                    <li><a href="#">Giao hàng toàn quốc</a></li>
+                                    <li><a href="#">Thanh toán miễn phí</a></li>
+                                    <li><a href="#">Phiếu quà tặng</a></li>
+                                    <li><a href="#">Thanh toán Online</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-sm-4 col-12">
+                            <div class="footer-column">
+                                <h6 class="footer-title">TÀI KHOẢN</h6>
+
+                                <ul class="footer-list">
+                                    <li><a href="#">Đăng ký</a></li>
+                                    <li><a href="#">Đăng nhập</a></li>
+                                    <li><a href="#">Hồ sơ cá nhân</a></li>
+                                    <li><a href="#">Quên mật khẩu</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-sm-4 col-12">
+                            <div class="footer-column">
+                                <h6 class="footer-title">GIỎ HÀNG</h6>
+
+                                <ul class="footer-list">
+                                    <li><a href="#">Giỏ hàng</a></li>
+                                    <li><a href="#">Tra cứu đơn hàng</a></li>
+                                    <li><a href="#">Sản phẩm yêu thích</a></li>
+                                    <li><a href="#">Lịch sử mua hàng</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-12">
+                            <div class="footer-column">
+                                <h6 class="footer-title">LIÊN HỆ</h6>
+
+                                <ul class="footer-list footer-contact">
+                                    <li>
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        <span>227 Nguyễn Văn Cừ, Phường Chợ Quán, Thành phố Hồ Chí Minh</span>
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+84 909 456 789</span>
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>info@gamestore.com.vn</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6 col-12">
+                            <form class="footer-subscribe-form">
+                                <input type="email" class="subscribe-input" placeholder="Email" />
+                                <button type="submit" class="subscribe-button">Đăng ký</button>
+                            </form>
+                        </div>
+                        <div class="col-md-6 col-12">
+                            <ul class="social-icons">
+                                <li>
+                                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="fa-brands fa-google-plus-g"></i></a>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- script -->
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/jquery-3.7.1.min.js"></script>
+        <script src="js/jquery-ui.js"></script>
+        <script src="js/owl.carousel.js"></script>
+        <script src="js/script.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>

@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Giỏ hàng</title>
+        <link rel="stylesheet" href="css/all.min.css" />
+        <link rel="stylesheet" href="css/bootstrap.min.css" />
+        <link rel="stylesheet" href="css/jquery-ui.css" />
+        <link rel="stylesheet" href="css/jquery-ui.theme.css" />
+        <link rel="stylesheet" href="css/owl.carousel.css" />
+        <link rel="stylesheet" href="css/owl.theme.default.css" />
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <header class="header">
+            <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+                <div class="container-fluid">
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="offcanvas"
+                        data-bs-target="#headerNavBar"
+                        aria-controls="headerNavBar"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation"
+                    >
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <a class="navbar-brand" href="home.html">
+                        <img id="logo" src="./images/logo-light.png" alt="Game Store" />
+                    </a>
+
+                    <div class="offcanvas offcanvas-start" tabindex="-1" id="headerNavBar">
+                        <div class="offcanvas-header">
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        </div>
+
+                        <div class="offcanvas-body">
+                            <ul class="navbar-nav">
+                                <li class="nav-item">
+                                    <a class="nav-link" aria-current="page" href="home.html">Trang chủ</a>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link active dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Cửa hàng</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="shop.html">Cửa hàng</a></li>
+                                        <li><a class="dropdown-item" href="shopping-cart.html">Giỏ hàng</a></li>
+                                        <li><a class="dropdown-item" href="payment.html">Thanh toán</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">danh mục</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="shop.html">Tất cả sản phẩm</a></li>
+                                        <li><a class="dropdown-item" href="shop.html">Sản phẩm theo chủ đề</a></li>
+                                        <li><a class="dropdown-item" href="shop.html">Sản phẩm Nổi bật</a></li>
+                                        <li><a class="dropdown-item" href="shop.html">Sản phẩm Thịnh hành</a></li>
+                                        <li><a class="dropdown-item" href="shop.html">Các tựa Game thịnh hành</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Tin tức</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Liên hệ</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <ul class="navbar-icons-list">
+                        <li class="navbar-icon">
+                            <button id="btn-search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                        </li>
+                        <li class="navbar-icon">
+                            <button><i class="fa-solid fa-user"></i></button>
+                        </li>
+                        <li class="navbar-icon">
+                            <button class="btn-basket-shopping">
+                                <a href="shopping-cart.html"><i class="fa-solid fa-basket-shopping"></i></a>
+                                <span> 4 </span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+                <form action="" id="search-form">
+                    <input type="text" name="search" placeholder="Tìm kiếm sản phẩm..." />
+                    <button class="btn-1" id="sf-btn-submit" type="submit">Tìm kiếm</button>
+                    <button class="sf-btn-close"><i class="fa-solid fa-x"></i></button>
+                </form>
+            </nav>
+        </header>
+
+        <section class="breadcrumbs">
+            <div class="section-title">
+                <div class="title">
+                    <span class="line-1"></span>
+                    <ol>
+                        <li class="breadcrumb-item"><a href="home.html">Trang chủ</a></li>
+                        <li class="breadcrumb-item active" aria-current="page"><a href="./shopping-cart.html">Giỏ hàng</a></li>
+                    </ol>
+                    <span class="line-2"></span>
+                </div>
+                <h4>Giỏ hàng</h4>
+            </div>
+        </section>
+
+        <section class="shopping-cart">
+            <div class="container-md">
+                <div class="row">
+                    <div class="col-xl-5 col-lg-4 col-12">
+                        <div class="shipping-estimate">
+                            <div class="se-progress">
+                                <i class="fa-solid fa-truck-fast"></i>
+                                <div class="progress se-progress-bar" role="progressbar" aria-label="Basic example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar se-progress-fill" style="width: 75%"></div>
+                                </div>
+                                <p class="se-progress-text">Mua thêm <strong>740.000 VNĐ</strong> để được <strong>Miễn phí vận chuyển</strong></p>
+                            </div>
+
+                            <h4 class="se-title">Ước tính phí vận chuyển</h4>
+
+                            <form action="" class="se-form">
+                                <div class="form-group">
+                                    <label for="country" class="form-label">Quốc gia/Khu vực <span class="required">*</span></label>
+                                    <select id="country" name="country" class="form-select">
+                                        <option selected>Việt Nam</option>
+                                        <option>Mỹ</option>
+                                        <option>Nhật Bản</option>
+                                        <option>Hàn Quốc</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="city" class="form-label">Tỉnh/Thành phố<span class="required">*</span></label>
+                                    <select id="city" name="city" class="form-select">
+                                        <option selected>Hồ Chí Minh</option>
+                                        <option>Hà Nội</option>
+                                        <option>Đà Nẵng</option>
+                                        <option>Cần Thơ</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ward" class="form-label">Phường/Xã<span class="required">*</span></label>
+                                    <select id="ward" name="ward" class="form-select">
+                                        <option selected>Phường Chợ Quán</option>
+                                        <option>Phường Sài Gòn</option>
+                                        <option>Phường Gia Định</option>
+                                        <option>Phường Chợ Lớn</option>
+                                    </select>
+                                </div>
+                                <button class="btn-2">phí vận chuyển</button>
+
+                                <div class="form-group-code">
+                                    <label for="note" class="form-label">Ghi chú đơn hàng</label>
+                                    <input type="text" name="note" id="note" placeholder="(nếu có)" />
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-7 col-lg-8 col-12">
+                        <div class="section-title">
+                            <h4>Giỏ hàng của bạn</h4>
+                        </div>
+
+                        <div class="cart-thead">
+                            <div class="row">
+                                <div class="col-5"><span>Sản phẩm</span></div>
+                                <div class="col-3 thead-quantity"><span>Số lượng</span></div>
+                                <div class="col-4"><span>Thành tiền</span></div>
+                            </div>
+                        </div>
+
+                        <div class="cart-body">
+                            <div class="cart-item">
+                                <div class="row">
+                                    <div class="col-5 cart-product">
+                                        <div class="cart-product-img">
+                                            <img src="./images/pr-white-1.webp" alt="" />
+                                        </div>
+
+                                        <div class="cart-product-info">
+                                            <h3 class="cart-product-name">G335</h3>
+                                            <p class="cart-product-filter">Màu trắng</p>
+                                            <p class="cart-product-old-price">5.600.000</p>
+                                            <p class="cart-product-new-price">4.490.000</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-3 cart-product-quantity">
+                                        <div class="product-quantity">
+                                            <button class="btn-2 btn-quantity-decrease">
+                                                <i class="fa-solid fa-minus"></i>
+                                            </button>
+                                            <input type="number" class="btn-2 input-quantity" value="1" min="1" />
+                                            <button class="btn-2 btn-quantity-increase">
+                                                <i class="fa-solid fa-plus"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-3 cart-product-price-total">
+                                        <p>4.490.000</p>
+                                    </div>
+
+                                    <div class="col-1 cart-product-delete">
+                                        <button><i class="fa-solid fa-trash"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="cart-item">
+                                <div class="row">
+                                    <div class="col-5 cart-product">
+                                        <div class="cart-product-img">
+                                            <img src="./images/pr-black-1.webp" alt="" />
+                                        </div>
+
+                                        <div class="cart-product-info">
+                                            <h3 class="cart-product-name">G335</h3>
+                                            <p class="cart-product-filter">Màu đen</p>
+                                            <p class="cart-product-old-price">5.600.000</p>
+                                            <p class="cart-product-new-price">4.490.000</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-3 cart-product-quantity">
+                                        <div class="product-quantity">
+                                            <button class="btn-2 btn-quantity-decrease">
+                                                <i class="fa-solid fa-minus"></i>
+                                            </button>
+                                            <input type="number" class="btn-2 input-quantity" value="1" min="1" />
+                                            <button class="btn-2 btn-quantity-increase">
+                                                <i class="fa-solid fa-plus"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-3 cart-product-price-total">
+                                        <p>4.490.000</p>
+                                    </div>
+
+                                    <div class="col-1 cart-product-delete">
+                                        <button><i class="fa-solid fa-trash"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="cart-item">
+                                <div class="row">
+                                    <div class="col-5 cart-product">
+                                        <div class="cart-product-img">
+                                            <img src="./images/pr-1.png" alt="" />
+                                        </div>
+
+                                        <div class="cart-product-info">
+                                            <h3 class="cart-product-name">Digital controller RS Gaming Set</h3>
+                                            <p class="cart-product-filter">Nguyên bộ</p>
+                                            <p class="cart-product-old-price">5.200.000</p>
+                                            <p class="cart-product-new-price">3.640.000</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-3 cart-product-quantity">
+                                        <div class="product-quantity">
+                                            <button class="btn-2 btn-quantity-decrease">
+                                                <i class="fa-solid fa-minus"></i>
+                                            </button>
+                                            <input type="number" class="btn-2 input-quantity" value="2" min="1" />
+                                            <button class="btn-2 btn-quantity-increase">
+                                                <i class="fa-solid fa-plus"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-3 cart-product-price-total">
+                                        <p>7.280.000</p>
+                                    </div>
+
+                                    <div class="col-1 cart-product-delete">
+                                        <button><i class="fa-solid fa-trash"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <table class="cart-summary">
+                            <tr class="cart-summary-row">
+                                <td class="cart-summary-label">Tạm tính</td>
+                                <td class="cart-summary-value subtotal">0</td>
+                            </tr>
+                            <tr class="cart-summary-row">
+                                <td class="cart-summary-label">Thuế GTGT</td>
+                                <td class="cart-summary-value tax">0</td>
+                            </tr>
+                            <tr class="cart-summary-row">
+                                <td class="cart-summary-label">Phí vận chuyển</td>
+                                <td class="cart-summary-value shipping-cost">50.000</td>
+                            </tr>
+                            <tr class="cart-summary-row cart-summary-row-total">
+                                <td class="cart-summary-label">TỔNG CỘNG</td>
+                                <td class="cart-summary-value grand-total"></td>
+                            </tr>
+                        </table>
+
+                        <div class="cart-nav-button">
+                            <a href="./shop.html"><button class="btn-cart">Tiếp tục mua sắm</button></a>
+                            <a href="./payment.html" class="payment-nav"><button class="btn-1">Thanh Toán</button></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="related-products">
+            <div class="section-title">
+                <div class="title">
+                    <span class="line-1"></span>
+                    <h5>SẢN PHẨM</h5>
+                    <span class="line-2"></span>
+                </div>
+                <h4>SẢN PHẨM TƯƠNG TỰ</h4>
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-sm-6 col-12">
+                        <div class="product-item">
+                            <span class="tag-sale">giảm 30%</span>
+                            <div class="pr-icons">
+                                <button class="btn-3"><i class="fa-solid fa-heart"></i></button>
+                                <button class="btn-3"><i class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-3"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <div class="pr-img">
+                                <img class="w-100" src="./images/pr-1.png" alt="" />
+                            </div>
+                            <h5 class="pr-name">DIGITAL CONTROLLERS GAMING SET</h5>
+                            <div class="pr-prices">
+                                <span class="old-price">5.200.000</span>
+                                <span class="new-price">3.640.000 vnđ</span>
+                            </div>
+                            <button onclick="redirectToProduct()" class="btn-nav-2">Mua ngay</button>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 col-12">
+                        <div class="product-item">
+                            <div class="pr-icons">
+                                <button class="btn-3"><i class="fa-solid fa-heart"></i></button>
+                                <button class="btn-3"><i class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-3"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <div class="pr-img">
+                                <img class="w-100" src="./images/pr-2.png" alt="" />
+                            </div>
+                            <h5 class="pr-name">RED BUTO REALITY GLASSES JOYSTICK</h5>
+                            <div class="pr-prices">
+                                <span class="new-price">2.375.000 vnđ</span>
+                            </div>
+                            <button onclick="redirectToProduct()" class="btn-nav-2">Mua ngay</button>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 col-12">
+                        <div class="product-item">
+                            <span class="tag-sale">giảm 10%</span>
+                            <div class="pr-icons">
+                                <button class="btn-3"><i class="fa-solid fa-heart"></i></button>
+                                <button class="btn-3"><i class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-3"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <div class="pr-img">
+                                <img class="w-100" src="./images/pr-3.png" alt="" />
+                            </div>
+                            <h5 class="pr-name">BLUE HEADPHONE GLASSES & CONTROLLERS</h5>
+                            <div class="pr-prices">
+                                <span class="old-price">3.600.000</span>
+                                <span class="new-price">3.240.000 vnđ</span>
+                            </div>
+                            <button onclick="redirectToProduct()" class="btn-nav-2">Mua ngay</button>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 col-12">
+                        <div class="product-item">
+                            <div class="pr-icons">
+                                <button class="btn-3"><i class="fa-solid fa-heart"></i></button>
+                                <button class="btn-3"><i class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-3"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <div class="pr-img">
+                                <img class="w-100" src="./images/pr-4.png" alt="" />
+                            </div>
+                            <h5 class="pr-name">DIGITAL GLASSES & CONTROLLERS TABLE</h5>
+                            <div class="pr-prices">
+                                <span class="new-price">2.800.000 vnđ</span>
+                            </div>
+                            <button onclick="redirectToProduct()" class="btn-nav-2">Mua ngay</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-top">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-3 col-sm-4 col-12">
+                            <div class="footer-column">
+                                <h6 class="footer-title">DỊCH VỤ</h6>
+
+                                <ul class="footer-list">
+                                    <li><a href="#">Giao hàng toàn quốc</a></li>
+                                    <li><a href="#">Thanh toán miễn phí</a></li>
+                                    <li><a href="#">Phiếu quà tặng</a></li>
+                                    <li><a href="#">Thanh toán Online</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-sm-4 col-12">
+                            <div class="footer-column">
+                                <h6 class="footer-title">TÀI KHOẢN</h6>
+
+                                <ul class="footer-list">
+                                    <li><a href="#">Đăng ký</a></li>
+                                    <li><a href="#">Đăng nhập</a></li>
+                                    <li><a href="#">Hồ sơ cá nhân</a></li>
+                                    <li><a href="#">Quên mật khẩu</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-sm-4 col-12">
+                            <div class="footer-column">
+                                <h6 class="footer-title">GIỎ HÀNG</h6>
+
+                                <ul class="footer-list">
+                                    <li><a href="#">Giỏ hàng</a></li>
+                                    <li><a href="#">Tra cứu đơn hàng</a></li>
+                                    <li><a href="#">Sản phẩm yêu thích</a></li>
+                                    <li><a href="#">Lịch sử mua hàng</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-12">
+                            <div class="footer-column">
+                                <h6 class="footer-title">LIÊN HỆ</h6>
+
+                                <ul class="footer-list footer-contact">
+                                    <li>
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        <span>227 Nguyễn Văn Cừ, Phường Chợ Quán, Thành phố Hồ Chí Minh</span>
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+84 909 456 789</span>
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>info@gamestore.com.vn</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6 col-12">
+                            <form class="footer-subscribe-form">
+                                <input type="email" class="subscribe-input" placeholder="Email" />
+                                <button type="submit" class="subscribe-button">Đăng ký</button>
+                            </form>
+                        </div>
+                        <div class="col-md-6 col-12">
+                            <ul class="social-icons">
+                                <li>
+                                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="fa-brands fa-google-plus-g"></i></a>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                                </li>
+                                <li>
+                                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- script -->
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/jquery-3.7.1.min.js"></script>
+        <script src="js/jquery-ui.js"></script>
+        <script src="js/owl.carousel.js"></script>
+        <script src="js/script.js"></script>
+        <script src="js/main.js"></script>
+        <script src="js/shopping-cart.js"></script>
+    </body>
+</html>

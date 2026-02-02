@@ -21,7 +21,8 @@ $(document).ready(function () {
         }
     });
 });
-// ========================================
+
+// HOME ========================================
 $(document).ready(function () {
     var cat = $("#categories");
     cat.owlCarousel({
@@ -55,16 +56,6 @@ $(document).ready(function () {
         }
         e.preventDefault();
     });
-});
-
-$(document).ready(function () {
-    var heightFlashSale = $(".flash-sale-img").height();
-    $(".flash-sale-content").height(heightFlashSale);
-});
-
-$(document).ready(function () {
-    var heightGaming = $(".gaming").height();
-    $(".gaming-content").height(heightGaming);
 });
 
 $(document).ready(function () {
@@ -133,51 +124,55 @@ $(document).ready(function () {
     });
 });
 
+// Nav Product ========================================
 function redirectToProduct() {
     window.location.href = "product-detail.html";
 }
 
-const itemsPerPage = 9;
-const totalItems = $(".product-item").length;
-const totalPages = Math.ceil(totalItems / itemsPerPage);
-let currentPage = 1;
+// SHOP ========================================
+$(document).ready(function () {
+    const itemsPerPage = 9;
+    const totalItems = $(".product-item").length;
+    const totalPages = Math.ceil(totalItems / itemsPerPage);
+    let currentPage = 1;
 
-for (let i = 1; i <= totalPages; i++) {
-    $(".page-numbers").append(`<button class="page-number">${i}</button>`);
-}
+    for (let i = 1; i <= totalPages; i++) {
+        $(".page-numbers").append(`<button class="page-number">${i}</button>`);
+    }
 
-function updatePagination() {
-    $(".product-item").hide();
-    const start = (currentPage - 1) * itemsPerPage;
-    const end = start + itemsPerPage;
-    $(".product-item").slice(start, end).show();
+    function updatePagination() {
+        $(".product-item").hide();
+        const start = (currentPage - 1) * itemsPerPage;
+        const end = start + itemsPerPage;
+        $(".product-item").slice(start, end).show();
 
-    $(".page-number").removeClass("active");
-    $(".page-number")
-        .eq(currentPage - 1)
-        .addClass("active");
+        $(".page-number").removeClass("active");
+        $(".page-number")
+            .eq(currentPage - 1)
+            .addClass("active");
 
-    $(".prev-page").prop("disabled", currentPage === 1);
-    $(".next-page").prop("disabled", currentPage === totalPages);
-}
+        $(".prev-page").prop("disabled", currentPage === 1);
+        $(".next-page").prop("disabled", currentPage === totalPages);
+    }
 
-$(document).on("click", ".page-number", function () {
-    currentPage = parseInt($(this).text());
+    $(document).on("click", ".page-number", function () {
+        currentPage = parseInt($(this).text());
+        updatePagination();
+    });
+
+    $(".prev-page").click(function () {
+        if (currentPage > 1) {
+            currentPage--;
+            updatePagination();
+        }
+    });
+
+    $(".next-page").click(function () {
+        if (currentPage < totalPages) {
+            currentPage++;
+            updatePagination();
+        }
+    });
+
     updatePagination();
 });
-
-$(".prev-page").click(function () {
-    if (currentPage > 1) {
-        currentPage--;
-        updatePagination();
-    }
-});
-
-$(".next-page").click(function () {
-    if (currentPage < totalPages) {
-        currentPage++;
-        updatePagination();
-    }
-});
-
-updatePagination();

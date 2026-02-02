@@ -403,19 +403,23 @@ section {
     .banner-img {
         .banner-image {
             width: 100%;
+            display: block;
         }
     }
     .banner-content {
         z-index: 1000;
         position: absolute;
-        bottom: -100%;
-        background: linear-gradient(to bottom, rgba($red-1, 0), rgba($red-1, 1));
+        bottom: 0;
+        left: 0;
         width: 100%;
+        height: 100%;
+        background: linear-gradient(to bottom, rgba($red-1, 0), rgba($red-1, 1));
         display: flex;
         flex-direction: column;
         justify-content: flex-end;
         align-items: flex-start;
-        transition: all 1s cubic-bezier(0.25, 1, 0.5, 1);
+        transform: translateY(100%);
+        transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
 
         .btn-nav {
             position: absolute;
@@ -431,9 +435,8 @@ section {
         }
     }
     &:hover {
-        transition: all 1s cubic-bezier(0.25, 1, 0.5, 1);
         .banner-content {
-            bottom: 0px;
+            transform: translateY(0);
         }
     }
 }
@@ -862,13 +865,10 @@ section {
                 &:hover {
                     .cat-img {
                         border-radius: 50%;
-                        border: 2px solid $red-1;
+                        border: 2px solid $light;
                         img {
-                            background-color: $red-1;
+                            background-color: $light;
                         }
-                    }
-                    .cat-name > p {
-                        color: $red;
                     }
                 }
             }
@@ -974,7 +974,7 @@ section {
     }
 }
 .feedbacks {
-    background-image: url(/images/bg-1.jpg);
+    background-image: url("../images/bg-1.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -1618,6 +1618,9 @@ section {
 
                 li {
                     max-width: 76px;
+                    @include respond(xs) {
+                        width: 58px;
+                    }
                     img {
                         width: 100%;
                     }
@@ -1698,6 +1701,13 @@ section {
     }
     @include respond(xs) {
         padding: 3rem;
+    }
+}
+
+.related-products {
+    .product-item {
+        margin-left: auto;
+        margin-right: auto;
     }
 }
 //---------------------------------------------------------
@@ -2351,6 +2361,14 @@ section {
 
             .form-group {
                 align-items: end;
+
+                .btn-2 {
+                    @include respond(xs) {
+                        margin: 0;
+                        padding-left: 12px;
+                        padding-right: 12px;
+                    }
+                }
 
                 .toast-container {
                     position: fixed;
